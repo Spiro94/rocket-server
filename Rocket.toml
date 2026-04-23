@@ -1,0 +1,8 @@
+[default]
+port = 3000
+workers = 4          # number of async worker threads (default = num CPU cores)
+log_level = "normal" # "off", "normal", "debug", "critical"
+
+[release]
+port = 8080
+log_level = "normal"
